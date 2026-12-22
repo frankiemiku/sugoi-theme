@@ -1,0 +1,22 @@
+{
+  "name": "sugoi-theme",
+  "displayName": "Sugoi Theme",
+  "description": "SugoiLight and SugoiDark: silver, aqua and pink, inspired by early 2000s fan sites",
+  "version": "1.0.0",
+  "publisher": "frankiemiku",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": { "color": "#39c5bb", "theme": "light" },
+  "repository": { "type": "git", "url": "https://github.com/frankiemiku/sugoi-theme" },
+  "homepage": "https://github.com/frankiemiku/sugoi-theme",
+  "bugs": { "url": "https://github.com/frankiemiku/sugoi-theme/issues" },
+  "keywords": ["theme", "light", "dark", "pink", "aqua", "teal", "kawaii", "retro"],
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      { "label": "SugoiLight", "uiTheme": "vs", "path": "./themes/SugoiLight-color-theme.json" },
+      { "label": "SugoiDark", "uiTheme": "vs-dark", "path": "./themes/SugoiDark-color-theme.json" }
+    ]
+  }
+}
